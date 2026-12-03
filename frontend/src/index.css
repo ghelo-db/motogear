@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-500: #f97316;
+  --color-brand-600: #ea580c;
+  --color-brand-700: #c2410c;
+}
+
+/* Reusable classes, so long class lists are not repeated everywhere. */
+@utility btn {
+  @apply cursor-pointer rounded-lg px-4 py-2 font-semibold disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply bg-brand-700 text-white hover:bg-orange-800;
+}
+@utility btn-secondary {
+  @apply bg-slate-200 text-slate-800 hover:bg-slate-300;
+}
+@utility input {
+  @apply w-full rounded-lg border border-slate-300 bg-white p-2.5;
+}
+@utility card {
+  @apply rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200;
+}
